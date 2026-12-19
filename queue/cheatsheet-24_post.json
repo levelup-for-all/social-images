@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-24_post",
+  "at": "2027-01-12T12:00:00-06:00",
+  "kind": "image",
+  "caption": "What is AI agent orchestration? Running several AI agents, on one page.\n\nOne agent does the research. One writes. One checks. And you? You're the conductor.\n\nOrchestration means splitting a job between several AI agents, directing them, and deciding what goes out. The conductor doesn't play every instrument, but is responsible for the music.\n\nYou don't need an orchestra for a simple tune. Start with one agent and one task, done well. Add another when the job really needs it.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full quiz on YouTube: \"AI terms explained simply: RAG, MCP, agents and more (with a quiz)\" (link in bio).\n\n#AIAgents #AIOrchestration #LearnAI #AIExplained #AIatWork",
+  "alt": "Cheat sheet titled What is orchestration? from AI Made Simple. A young office worker points the way in a concert hall with red curtains, beside two white robots, one holding a page, with the line: You conduct. The agents play. Split the work: One researches; One writes; One checks. Your job: Split it, direct it, decide what goes out. The conductor doesn't play every instrument. Don't start here: One agent, one task, done well. Add more when you need them.",
+  "media": [
+    "cheatsheet-24_post__cheatsheet-24_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-24-orchestration/renders/cheatsheet-24_post_instagram.json"
+}
