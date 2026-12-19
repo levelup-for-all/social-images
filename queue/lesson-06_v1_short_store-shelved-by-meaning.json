@@ -1,0 +1,11 @@
+{
+  "id": "lesson-06_v1_short_store-shelved-by-meaning",
+  "at": "2027-01-08T09:00:00-06:00",
+  "kind": "reel",
+  "caption": "Vector search, explained with a grocery store\n\nEmbeddings put text on shelves by meaning, so 'how do I get my money back?' finds the returns policy with no words in common. Keywords read the exact label.\n\nFull lesson on YouTube: \"How to give AI the right context: RAG and vector search explained\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with ElevenLabs.\n\n#AI #RAG #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-06_v1_short_store-shelved-by-meaning__lesson-06_v1_short_store-shelved-by-meaning.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-06/renders/lesson-06_v1_short_store-shelved-by-meaning_instagram.json"
+}
