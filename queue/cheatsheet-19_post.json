@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-19_post",
+  "at": "2026-12-31T12:00:00-06:00",
+  "kind": "image",
+  "caption": "What are open weights in AI? Open vs closed AI models, on one page.\n\nA closed model is like an agency. You send the work over, they do it, and you pay. Easy, but your work leaves your building.\n\nAn open-weights model is one you can download and run on your own computers. Your data can stay with you. In return, you look after the hardware, the setup and the upkeep.\n\nWhy \"weights\" and not just \"open\"? You get the trained model, but usually not everything that went into making it.\n\nAnd the label isn't a promise. Some closed services say they won't keep your data or train on it. Read the terms.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full lesson on YouTube: \"Which AI model should you use? Small, large or reasoning\" (link in bio).\n\n#OpenWeights #OpenSourceAI #AIPrivacy #LearnAI #AIExplained",
+  "alt": "Cheat sheet titled What are open weights? from AI Made Simple. A technician in a teal hijab carries a cardboard box into a dark server room with glowing machines, with the line: A model you can download and run. Two kinds of hire: Closed An agency, You send the work out; Open In your building, You run it yourself. The trade: Your data can stay with you. But you look after the computers. Don't assume: Open isn't automatically safer. Read the terms, not the label.",
+  "media": [
+    "cheatsheet-19_post__cheatsheet-19_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-19-open-weights/renders/cheatsheet-19_post_instagram.json"
+}
