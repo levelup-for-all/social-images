@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-13_post",
+  "at": "2026-12-23T12:00:00-06:00",
+  "kind": "image",
+  "caption": "How to keep your API key safe, on one page.\n\nAn API key is like a card on file at a restaurant: it tells the provider whose tab the order goes on. So treat it like a password.\n\nNever type it into your code. Save it in an environment variable, a setting on your own computer outside the code, and never commit it to GitHub. Bots scan public code for leaked keys.\n\nAlready leaked one? Cancel it on the provider's website and create a new one. Deleting the line isn't enough, because the old version stays in the code's history.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full lesson on YouTube: \"What is an API? Your first AI API call in Python\" (link in bio).\n\n#APIKey #CyberSecurity #LearnToCode #GitHub #LearnAI",
+  "alt": "Cheat sheet titled Keep your API key safe from AI Made Simple. A glowing golden key stands inside an open steel safe on a wooden desk, with city lights in the window at night, with the line: It's your card on file. Why it matters: Bots scan public code for leaked keys. Strangers order, you pay. Where it goes: Not in your code; In an environment variable; Never committed. Leaked it? Cancel it at the provider and make a new one. Deleting the line isn't enough.",
+  "media": [
+    "cheatsheet-13_post__cheatsheet-13_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-13-api-key/renders/cheatsheet-13_post_instagram.json"
+}
