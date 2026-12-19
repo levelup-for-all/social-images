@@ -1,0 +1,11 @@
+{
+  "id": "lesson-06_v1_short_rag-open-book-exam",
+  "at": "2027-01-03T18:00:00-06:00",
+  "kind": "reel",
+  "caption": "What is RAG? An open-book exam for AI\n\nThe AI looks up the right pages first, then answers from them instead of from memory alone.\n\nFull lesson on YouTube: \"How to give AI the right context: RAG and vector search explained\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with ElevenLabs.\n\n#AI #RAG #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-06_v1_short_rag-open-book-exam__lesson-06_v1_short_rag-open-book-exam.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-06/renders/lesson-06_v1_short_rag-open-book-exam_instagram.json"
+}
