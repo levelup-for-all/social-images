@@ -1,0 +1,19 @@
+{
+  "id": "recap-01_v2_carousel",
+  "at": "2026-12-22T09:15:00-06:00",
+  "kind": "carousel",
+  "caption": "10 questions on AI basics: the short version. Swipe through.\n\n1. 750 words is about 1,000 tokens. A token is about three quarters of a word.\n2. A link is not proof. Open it and check it says what the model claims.\n3. \"Answer as a table with two columns\" is the format: what done looks like.\n4. 20 labeled examples, run on every prompt change: that's an eval.\n5. Every example starts with \"Great question!\"? So will the answers.\n6. In the restaurant, the chef is the model. The waiter is the API.\n7. A schema guarantees the shape, not the judgment.\n8. system=\"...\" in your code is lesson 2's system prompt.\n\nFull lesson on YouTube: \"AI basics quiz: 10 questions on LLMs, prompts and APIs\" (link in bio).\n\n#AI #AIQuiz #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "recap-01_v2_carousel__slide_01.jpg",
+    "recap-01_v2_carousel__slide_02.jpg",
+    "recap-01_v2_carousel__slide_03.jpg",
+    "recap-01_v2_carousel__slide_04.jpg",
+    "recap-01_v2_carousel__slide_05.jpg",
+    "recap-01_v2_carousel__slide_06.jpg",
+    "recap-01_v2_carousel__slide_07.jpg",
+    "recap-01_v2_carousel__slide_08.jpg",
+    "recap-01_v2_carousel__slide_09.jpg"
+  ],
+  "source": "ai-made-simple/production/recap-01/renders/recap-01_v2_carousel_instagram.json"
+}
