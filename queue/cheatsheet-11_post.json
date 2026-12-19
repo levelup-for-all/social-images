@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-11_post",
+  "at": "2026-12-20T12:00:00-06:00",
+  "kind": "image",
+  "caption": "What is an API? The simplest explanation, on one page.\n\nIn a restaurant you don't walk into the kitchen. A waiter takes your order and brings back the food.\n\nAn API does the same for programs. It's a way for one program to ask another for something, without knowing how it works inside. The menu is the list of what you're allowed to ask for.\n\nMost weather apps don't run weather stations: they ask a weather service's API. And when your code uses an AI model, it asks through the provider's API.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full lesson on YouTube: \"What is an API? Your first AI API call in Python\" (link in bio).\n\n#API #LearnToCode #LearnAI #AIExplained #Python",
+  "alt": "Cheat sheet titled What is an API? from AI Made Simple. A small white robot waiter carries a steaming plate through a candle-lit restaurant, with a bright kitchen window behind it, with the line: The waiter between two programs. How it works: You pick from the menu; The waiter takes the order; The kitchen sends it back. You use them all day: Weather apps, maps, \"Sign in with Google\": one program asks another. With AI: The model is the kitchen. Your code places the order.",
+  "media": [
+    "cheatsheet-11_post__cheatsheet-11_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-11-api/renders/cheatsheet-11_post_instagram.json"
+}
