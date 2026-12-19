@@ -1,0 +1,11 @@
+{
+  "id": "lesson-03_v2_short_two-hundred-emails",
+  "at": "2026-12-19T18:00:00-06:00",
+  "kind": "reel",
+  "caption": "200 emails, the same AI, and only one free morning\n\nOne person pastes emails into a chat, one at a time. The other runs a short script. Same AI, but only one made an API call.\n\nFull lesson on YouTube: \"What is an API? Your first AI API call in Python\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with ElevenLabs.\n\n#AI #API #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-03_v2_short_two-hundred-emails__lesson-03_v2_short_two-hundred-emails.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-03/renders/lesson-03_v2_short_two-hundred-emails_instagram.json"
+}
