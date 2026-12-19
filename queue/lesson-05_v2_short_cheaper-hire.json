@@ -1,0 +1,11 @@
+{
+  "id": "lesson-05_v2_short_cheaper-hire",
+  "at": "2026-12-31T18:00:00-06:00",
+  "kind": "reel",
+  "caption": "The expensive AI model can be the cheaper one\n\nDon't compare the price per token. Compare the cost of the finished job: the cheap one might need three tries.\n\nFull lesson on YouTube: \"Which AI model should you use? Small, large or reasoning\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with ElevenLabs.\n\n#AI #LLM #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-05_v2_short_cheaper-hire__lesson-05_v2_short_cheaper-hire.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-05/renders/lesson-05_v2_short_cheaper-hire_instagram.json"
+}
