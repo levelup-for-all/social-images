@@ -1,0 +1,11 @@
+{
+  "id": "recap-01_v2_short_study-link-quiz",
+  "at": "2026-12-23T09:00:00-06:00",
+  "kind": "reel",
+  "caption": "AI gave you a link to a study. Now what?\n\nLinks, names and numbers are exactly what a model can make up. Asking \"are you sure?\" checks nothing: open the link and check it says what the model claims.\n\nFull lesson on YouTube: \"AI basics quiz: 10 questions on LLMs, prompts and APIs\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with ElevenLabs.\n\n#AI #AIQuiz #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "recap-01_v2_short_study-link-quiz__recap-01_v2_short_study-link-quiz.mp4"
+  ],
+  "source": "ai-made-simple/production/recap-01/renders/recap-01_v2_short_study-link-quiz_instagram.json"
+}
