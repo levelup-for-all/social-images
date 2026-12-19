@@ -1,0 +1,11 @@
+{
+  "id": "lesson-06_v1_short_lost-in-the-middle",
+  "at": "2027-01-02T18:00:00-06:00",
+  "kind": "reel",
+  "caption": "Where does AI lose your most important instruction?\n\nIn a long input, the middle. Models pay most attention to the start and the end.\n\nFull lesson on YouTube: \"How to give AI the right context: RAG and vector search explained\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with ElevenLabs.\n\n#AI #RAG #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-06_v1_short_lost-in-the-middle__lesson-06_v1_short_lost-in-the-middle.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-06/renders/lesson-06_v1_short_lost-in-the-middle_instagram.json"
+}
