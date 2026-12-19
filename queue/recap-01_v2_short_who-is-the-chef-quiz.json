@@ -1,0 +1,11 @@
+{
+  "id": "recap-01_v2_short_who-is-the-chef-quiz",
+  "at": "2026-12-27T09:00:00-06:00",
+  "kind": "reel",
+  "caption": "API, model or your code: who is the chef?\n\nIn the restaurant picture, the model is the chef, the API is the waiter, and your code is the customer placing the order.\n\nFull lesson on YouTube: \"AI basics quiz: 10 questions on LLMs, prompts and APIs\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with ElevenLabs.\n\n#AI #AIQuiz #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "recap-01_v2_short_who-is-the-chef-quiz__recap-01_v2_short_who-is-the-chef-quiz.mp4"
+  ],
+  "source": "ai-made-simple/production/recap-01/renders/recap-01_v2_short_who-is-the-chef-quiz_instagram.json"
+}
