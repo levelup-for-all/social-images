@@ -1,0 +1,17 @@
+{
+  "id": "carousel-01_carousel",
+  "at": "2027-01-10T12:00:00-06:00",
+  "kind": "carousel",
+  "caption": "5 things researchers found when they tested AI answers: the short version. Swipe through.\n\n1. Challenged with questions like \"are you sure?\", AI models changed their answer about half the time, and ended up less accurate (Laban et al., 2023).\n2. In one test of eight chatbots, about 4 in 10 references were wrong or made up (arXiv 2505.18059, 2025).\n3. The more certain people sounded, the more the AI flattered them. Asking a real question helped (arXiv 2602.23971, 2026, a preprint).\n4. With nothing new to go on, models rarely fixed their own reasoning. Bring a real fact: the error, the real total (Huang et al., 2024).\n5. Checking facts separately cut made-up answers (Dhuliawala et al., 2024).\n\nFull lesson on YouTube: \"How to challenge AI: 6 ways to catch made-up answers\" (link in bio).\n\n#AIResearch #AITips #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "carousel-01_carousel__slide_01.jpg",
+    "carousel-01_carousel__slide_02.jpg",
+    "carousel-01_carousel__slide_03.jpg",
+    "carousel-01_carousel__slide_04.jpg",
+    "carousel-01_carousel__slide_05.jpg",
+    "carousel-01_carousel__slide_06.jpg",
+    "carousel-01_carousel__slide_07.jpg"
+  ],
+  "source": "ai-made-simple/social/carousel-01-ai-research/renders/carousel-01_carousel_instagram.json"
+}
