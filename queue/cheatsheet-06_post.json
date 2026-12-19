@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-06_post",
+  "at": "2026-12-19T11:00:00-06:00",
+  "kind": "image",
+  "caption": "What is few-shot prompting? Show the AI an example, on one page.\n\nSometimes it's hard to describe what you want. It's much easier to show it.\n\nPaste one or two examples of good output into your prompt and say: follow this style. The AI picks up the pattern: the length, the tone, the structure. Pattern-matching is what large language models do best.\n\nBut it copies everything, including what you didn't mean. If every example has the same quirk, you'll get more of it. Pick examples that differ from each other and are good in the ways you want.\n\nThe terms: few-shot prompting means a few examples in the prompt; zero-shot means none.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full lesson on YouTube: \"How to write better AI prompts\" (link in bio). Next up: test your prompts like code.\n\n#PromptEngineering #FewShot #LearnAI #AIExplained #ChatGPT",
+  "alt": "Cheat sheet titled What is few-shot prompting?, from AI Made Simple. Two glowing example cards with the same golden pattern sit on a desk while a golden pen copies the pattern onto a third card, with the line: Show it, don't just tell it. How it works: paste one or two good examples; say follow this style; it copies the pattern. Careful: it copies everything, quirks included; pick examples that differ. The terms: few-shot means a few examples in the prompt; zero-shot means none.",
+  "media": [
+    "cheatsheet-06_post__cheatsheet-06_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-06-few-shot/renders/cheatsheet-06_post_instagram.json"
+}
