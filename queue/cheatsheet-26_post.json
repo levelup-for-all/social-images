@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-26_post",
+  "at": "2027-01-14T12:00:00-06:00",
+  "kind": "image",
+  "caption": "How to choose an AI model: test it on your own work, on one page.\n\nA leaderboard tells you how a model did on someone else's test. That's a résumé. You still need the interview.\n\nTake ten to twenty real examples from your own work. Run two or three models on them. Then compare the answers, the time and the cost.\n\nStart with a good all-rounder. If a cheaper model does just as well on your examples, switch. If it struggles, try one that thinks longer.\n\nAnd repeat it every few months, because prices and models change fast.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full lesson on YouTube: \"Which AI model should you use? Small, large or reasoning\" (link in bio).\n\n#AIModels #AIEvals #LearnAI #AIExplained #AIatWork",
+  "alt": "Cheat sheet titled Interview your AI model from AI Made Simple. A person with short grey hair, glasses and a blue blazer checks a tablet, facing a white robot across a long table with trophies on the shelves behind, with the line: A leaderboard is only a résumé. Give it a real task: Take 10–20 of your examples; Run two or three models; Compare side by side. Compare three things: The answer, the time and the cost. Not only the answer. Then repeat: Check again every few months. Prices and models change fast.",
+  "media": [
+    "cheatsheet-26_post__cheatsheet-26_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-26-test-a-model/renders/cheatsheet-26_post_instagram.json"
+}
