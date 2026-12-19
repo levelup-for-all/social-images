@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-21_post",
+  "at": "2027-01-03T12:00:00-06:00",
+  "kind": "image",
+  "caption": "What is RAG in AI? Retrieval-augmented generation explained simply, on one page.\n\nPicture an open-book exam. Instead of answering from memory alone, you look up the right page first. Then you write.\n\nThat's RAG. The tool searches your documents, puts the best pieces in front of the AI, and the AI answers from them. Many \"chat with your documents\" tools work this way.\n\nIt helps, but it isn't a guarantee. The tool can fetch the wrong page, or misread the right one. So ask which page it used, open it, and check the line.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full lesson on YouTube: \"How to give AI the right context: RAG and vector search explained\" (link in bio).\n\n#RAG #LearnAI #AIExplained #AIatWork #ArtificialIntelligence",
+  "alt": "Cheat sheet titled What is RAG? from AI Made Simple. A white robot hovers beside an open book lit by a lamp on a desk in a quiet classroom, with the line: An open-book exam for AI. How it works: Look up the right pages; Put them on the desk; Answer from them. What the letters mean: Retrieval-augmented generation: look it up, then write the answer. Still check: It can fetch the wrong page. Ask which page it used, then open it.",
+  "media": [
+    "cheatsheet-21_post__cheatsheet-21_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-21-rag/renders/cheatsheet-21_post_instagram.json"
+}
