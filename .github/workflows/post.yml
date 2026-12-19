@@ -2,7 +2,7 @@
 name: Post to Instagram
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/5 * * * *"   # GitHub may start a run a few minutes late; free in a public repo
   workflow_dispatch:
 permissions:
   contents: write
