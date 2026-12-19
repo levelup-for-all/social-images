@@ -1,0 +1,11 @@
+{
+  "id": "lesson-03_v2_short_api-is-a-waiter",
+  "at": "2026-12-21T09:00:00-06:00",
+  "kind": "reel",
+  "caption": "What is an API? Think of a waiter\n\nYou don't walk into the kitchen. A waiter takes your order and brings back the food. That waiter is an API, and the menu is what you're allowed to ask for.\n\nFull lesson on YouTube: \"What is an API? Your first AI API call in Python\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with ElevenLabs.\n\n#AI #API #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-03_v2_short_api-is-a-waiter__lesson-03_v2_short_api-is-a-waiter.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-03/renders/lesson-03_v2_short_api-is-a-waiter_instagram.json"
+}
