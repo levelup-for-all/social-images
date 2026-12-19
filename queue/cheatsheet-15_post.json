@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-15_post",
+  "at": "2026-12-25T12:00:00-06:00",
+  "kind": "image",
+  "caption": "AI explained for family and friends: four words you can use at the dinner table.\n\nSomeone at the table will ask about AI. Four words are enough.\n\nLLM: a large language model. Think of autocomplete that read a giant library. It predicts the next piece of text, again and again.\n\nPrompt: what you type. A good one is a good brief, like you'd give a brilliant new colleague.\n\nToken: the small pieces it reads and writes. Short words are one piece, long words take a few.\n\nHallucination: when it makes something up and sounds completely sure. So check names, numbers and links.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full quiz on YouTube: \"AI basics quiz: 10 questions on LLMs, prompts and APIs\" (link in bio).\n\n#AIExplained #LearnAI #ChatGPT #AIForBeginners #AIMadeSimple",
+  "alt": "Cheat sheet titled 4 AI words for the dinner table from AI Made Simple. Six people of different ages and backgrounds laugh around a candle-lit dinner table while a young person with dark curly hair explains something, with the line: Someone will ask. Now you can answer. What is ChatGPT, really? An LLM: autocomplete that read a giant library. It predicts the next piece of text. How do I talk to it? With a prompt. Brief it like a brilliant new colleague. It reads in tokens, small pieces of words. Can I trust it? It can hallucinate: make things up and sound sure. Check names, numbers and links.",
+  "media": [
+    "cheatsheet-15_post__cheatsheet-15_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-15-dinner-words/renders/cheatsheet-15_post_instagram.json"
+}
