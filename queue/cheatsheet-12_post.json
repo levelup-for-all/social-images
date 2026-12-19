@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-12_post",
+  "at": "2026-12-21T12:00:00-06:00",
+  "kind": "image",
+  "caption": "What is structured output in AI? Why code needs a bento box, not a stew, on one page.\n\nWhen you chat with AI, it serves you a stew: everything mixed together in a friendly paragraph. You can pick out the bits you want. Code can't.\n\nSo order a bento box. You define the fields, their types and the allowed values. The answer has to match that shape, and your code finds the same thing in the same place every time.\n\nOne honest caveat: the shape is guaranteed, the judgment isn't. The model can still put a billing problem in the bug box.\n\nThe terms: structured outputs, and the schema is the box you design.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full lesson on YouTube: \"What is an API? Your first AI API call in Python\" (link in bio).\n\n#StructuredOutputs #JSON #LearnAI #AIExplained #Python",
+  "alt": "Cheat sheet titled Order a bento box, not a stew from AI Made Simple. A messy bowl of steaming stew stands beside an open bento box with rice, salmon, broccoli and orange in separate compartments, with the line: Give your code an answer it can read. A chat answer is a stew: Everything mixed in a friendly paragraph. Fine for people, hard for code. Ask for fixed boxes: 1 Category, Bug, billing, question; 2 Urgency, Low, medium, high; 3 Summary, One line. Careful: The shape is guaranteed. The judgment isn't. Test it on real messages.",
+  "media": [
+    "cheatsheet-12_post__cheatsheet-12_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-12-structured-output/renders/cheatsheet-12_post_instagram.json"
+}
