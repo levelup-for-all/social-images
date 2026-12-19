@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The cloud half of Instagram posting: runs in GitHub Actions in levelup-for-all/social-images, every 15 minutes,
+"""The cloud half of Instagram posting: runs in GitHub Actions in levelup-for-all/social-images, every 5 minutes,
 so posts go out on time with the PC off (creator, 2026-12-19).
 
 The PC (tools/social.py post-due, or cloud-queue) puts each approved post in that repo ahead of time:
@@ -188,7 +188,7 @@ def main():
             except Fail as e:
                 print(f"  note: {e}")
     if failed:
-        sys.exit(f"failed this run (tried again in 15 min while under {LATE_HOURS} h late): {', '.join(failed)}")
+        sys.exit(f"failed this run (tried again in 5 min while under {LATE_HOURS} h late): {', '.join(failed)}")
 
 
 if __name__ == "__main__":
