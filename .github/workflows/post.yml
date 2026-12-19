@@ -1,8 +1,9 @@
 # Posts due Instagram items from queue/ (see poster/instagram_poster.py). Source: video-series/pipeline/cloud/.
 name: Post to Instagram
 on:
+  # every 5 minutes; GitHub may start a run a few minutes late; free in a public repo
   schedule:
-    - cron: "*/5 * * * *"   # GitHub may start a run a few minutes late; free in a public repo
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
