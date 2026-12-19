@@ -1,0 +1,11 @@
+{
+  "id": "lesson-03_v2_short_stew-vs-bento",
+  "at": "2026-12-25T09:00:00-06:00",
+  "kind": "reel",
+  "caption": "Why your code needs a bento box, not a stew\n\nChat gives you a stew: everything mixed into a friendly paragraph. Code needs a bento box, fixed compartments it can read the same way every time. That's structured output.\n\nFull lesson on YouTube: \"What is an API? Your first AI API call in Python\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with ElevenLabs.\n\n#AI #API #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-03_v2_short_stew-vs-bento__lesson-03_v2_short_stew-vs-bento.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-03/renders/lesson-03_v2_short_stew-vs-bento_instagram.json"
+}
