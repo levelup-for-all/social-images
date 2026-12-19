@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-10_post",
+  "at": "2027-01-08T12:00:00-06:00",
+  "kind": "image",
+  "caption": "How to check AI answers: what to ask ChatGPT instead of \"are you sure?\", on one page.\n\nAsk an AI \"are you sure?\" and you get one of two things: the same answer with more confidence, or a new answer that agrees with you. Neither tells you if it's true.\n\nAsk it to show you instead. \"Which line does that come from?\" \"What did you assume?\" \"What's the weakest point?\"\n\nThen get a second look: turn the key facts into questions and ask them in a fresh chat. If the answers don't match, you've found the weak spot. If they do, that's a good sign, not proof.\n\nStrongest of all: bring a fact from outside, like the real error message or the real total.\n\nCover image made with AI.\n\nSave this for later and share it with someone who uses AI at work. Full lesson on YouTube: \"How to challenge AI\" (link in bio).\n\n#FactCheckAI #ChatGPTTips #AITips #LearnAI #AIatWork",
+  "alt": "Cheat sheet titled Stop asking are you sure?, from AI Made Simple. A person with a hand on their chin looks at a white robot at a street market, with the line: Don't ask if it's sure. Ask it to show you. Ask this instead: Which line says that? What did you assume? What's the weakest point? Get a second look: open a fresh chat and ask the key facts there, one by one. Strongest of all: bring a real fact, the error or the bank total. Yours is different. Find out why.",
+  "media": [
+    "cheatsheet-10_post__cheatsheet-10_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-10-check-ai/renders/cheatsheet-10_post_instagram.json"
+}
