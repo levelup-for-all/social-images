@@ -7,5 +7,11 @@
   "media": [
     "cheatsheet-07_post__cheatsheet-07_post.jpg"
   ],
-  "source": "ai-made-simple/social/cheatsheet-07-test-prompts/renders/cheatsheet-07_post_instagram.json"
+  "source": "ai-made-simple/social/cheatsheet-07-test-prompts/renders/cheatsheet-07_post_instagram.json",
+  "posted": {
+    "id": "17920052163603082",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DhJgyYcIdCC/",
+    "timestamp": "2026-12-19T23:30:29+0000"
+  }
 }
