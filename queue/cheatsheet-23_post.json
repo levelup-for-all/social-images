@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-23_post",
+  "at": "2027-01-11T12:00:00-06:00",
+  "kind": "image",
+  "caption": "What is MCP? The Model Context Protocol explained simply, on one page.\n\nYour AI assistant is clever, but your work sits behind doors: the ticket board, the documents, the calendar.\n\nMCP, the Model Context Protocol, is a shared standard for connecting AI to tools and data. Think of one kind of badge that works on many doors, instead of a new key for each one.\n\nYou still decide which doors it opens. Start with one system, give it only the access it needs, and be careful with connections from people you don't know.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full quiz on YouTube: \"AI terms explained simply: RAG, MCP, agents and more (with a quiz)\" (link in bio).\n\n#MCP #AIAgents #LearnAI #AIExplained #AITools",
+  "alt": "Cheat sheet titled What is MCP? from AI Made Simple. A white robot waves in a blue corridor with a row of colourful doors, each with a badge reader, with the line: One badge, many doors. The problem: Your tickets, files and calendar sit behind different locked doors. The badge: M Model, The AI you use; C Context, What it needs to see; P Protocol, A shared standard. You hold the keys: You decide which doors it opens. Start with one, and only what it needs.",
+  "media": [
+    "cheatsheet-23_post__cheatsheet-23_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-23-mcp/renders/cheatsheet-23_post_instagram.json"
+}
