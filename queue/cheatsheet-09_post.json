@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-09_post",
+  "at": "2027-01-07T12:00:00-06:00",
+  "kind": "image",
+  "caption": "What is grounding in AI? How to tie ChatGPT, Claude or Gemini to your own document, on one page.\n\nGrounding means tying the AI's answer to real material you can check: your contract, your policy, your meeting notes.\n\nThree lines that do it:\n1. \"Is this based only on facts from my documents, or did you make any assumptions?\"\n2. \"For each point, quote the exact line it comes from. If there's no quote, take the point out.\"\n3. \"If it's not in the document, say so.\"\n\nThen do the last step yourself: open the source and check it says what the AI says it does.\n\nCover image made with AI.\n\nSave this for later and share it with someone who uses AI at work. Full lesson on YouTube: \"How to challenge AI\" (link in bio).\n\n#AIGrounding #AIPrompts #LearnAI #AIExplained #AIatWork",
+  "alt": "Cheat sheet titled What is grounding?, from AI Made Simple. An office worker in a headscarf stands beside a white robot holding a sheet of paper, with the line: Every answer tied to your own page. Three lines to type: Facts only, or assumptions?; Quote the exact line; Not in there? Say so. Watch out for: no quote behind a point? Take the point out. Last step: open the source; it only counts if it says what the AI says.",
+  "media": [
+    "cheatsheet-09_post__cheatsheet-09_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-09-grounding/renders/cheatsheet-09_post_instagram.json"
+}
