@@ -1,0 +1,11 @@
+{
+  "id": "lesson-06_v1_short_more-makes-it-worse",
+  "at": "2027-01-07T09:00:00-06:00",
+  "kind": "reel",
+  "caption": "Why pasting everything makes AI worse\n\n18 leading models were tested: same task, longer input, every one got less reliable. Every extra document is another voice in a crowded room.\n\nFull lesson on YouTube: \"How to give AI the right context: RAG and vector search explained\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with ElevenLabs.\n\n#AI #RAG #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-06_v1_short_more-makes-it-worse__lesson-06_v1_short_more-makes-it-worse.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-06/renders/lesson-06_v1_short_more-makes-it-worse_instagram.json"
+}
