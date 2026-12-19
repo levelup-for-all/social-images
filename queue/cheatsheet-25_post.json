@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-25_post",
+  "at": "2027-01-13T12:00:00-06:00",
+  "kind": "image",
+  "caption": "What is chunking in RAG? Why AI reads your documents in small pieces, on one page.\n\nWhen you upload a long document, many AI tools don't read all of it for every question. They cut it into small pieces, called chunks, like index cards in a drawer. Then they pull the few cards that seem to match.\n\nThat's fast, but the cut matters. If a rule lands on one card and its exception on the next, the AI may only see the rule.\n\nSo write documents with clear headings. And when an answer matters, ask for the full section it came from, then read it yourself.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full lesson on YouTube: \"How to give AI the right context: RAG and vector search explained\" (link in bio).\n\n#RAG #Chunking #LearnAI #AIExplained #AIatWork",
+  "alt": "Cheat sheet titled Why AI reads in chunks from AI Made Simple. A white robot holds a page beside a tall wooden card cabinet with open drawers and cards flying out, with the line: Index cards, not whole books. How it works: Cut documents into pieces; Find the best pieces; Answer from those. Where it goes wrong: A bad cut. The rule is on one card, the exception is on the next. What you can do: Use clear headings, and ask for the full section, not just a line.",
+  "media": [
+    "cheatsheet-25_post__cheatsheet-25_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-25-chunks/renders/cheatsheet-25_post_instagram.json"
+}
