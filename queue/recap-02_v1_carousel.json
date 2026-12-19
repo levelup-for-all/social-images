@@ -1,0 +1,19 @@
+{
+  "id": "recap-02_v1_carousel",
+  "at": "2027-01-09T09:15:00-06:00",
+  "kind": "carousel",
+  "caption": "Do you speak AI? 6 questions: the short version. Swipe through.\n\n1. Chatbot: an expert on the phone. It answers, you do the work.\n2. Orchestration: directing several agents, like a conductor with an orchestra.\n3. Embedding: a card's place in the store, next to cards with a similar meaning.\n4. Hallucination: made up, but it sounds completely sure.\n\nFull lesson on YouTube: \"AI terms explained simply: RAG, MCP, agents and more (with a quiz)\" (link in bio).\n\n#AI #AIQuiz #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "recap-02_v1_carousel__slide_01.jpg",
+    "recap-02_v1_carousel__slide_02.jpg",
+    "recap-02_v1_carousel__slide_03.jpg",
+    "recap-02_v1_carousel__slide_04.jpg",
+    "recap-02_v1_carousel__slide_05.jpg",
+    "recap-02_v1_carousel__slide_06.jpg",
+    "recap-02_v1_carousel__slide_07.jpg",
+    "recap-02_v1_carousel__slide_08.jpg",
+    "recap-02_v1_carousel__slide_09.jpg"
+  ],
+  "source": "ai-made-simple/production/recap-02/renders/recap-02_v1_carousel_instagram.json"
+}
