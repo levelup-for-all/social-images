@@ -1,0 +1,20 @@
+{
+  "id": "lesson-04_v8_carousel",
+  "at": "2026-12-26T09:15:00-06:00",
+  "kind": "carousel",
+  "caption": "The 6 levels of AI: the short version. Swipe through.\n\n1. The people closest to the data see the asteroid first. That buys them time.\n2. Level 0: not yet. Often the company hasn't allowed it. Everyone starts somewhere.\n3. Level 1: chat. Like phoning an expert in a faraway tower.\n4. Level 2: copy and paste. You are the runner, carrying every message.\n5. Level 3: the AI works inside your project. It reads, runs and checks.\n6. Level 4: connected to your tools. Today's standard connector is MCP.\n7. Level 5: AI-native. Several agents at once; you decide what goes out.\n8. Don't ask \"are you sure?\" Ask for the evidence: the source, the test, the line.\n\nFull lesson on YouTube: \"The 6 levels of working with AI: which one are you on?\" (link in bio).\n\n#AI #AIAgents #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-04_v8_carousel__slide_01.jpg",
+    "lesson-04_v8_carousel__slide_02.jpg",
+    "lesson-04_v8_carousel__slide_03.jpg",
+    "lesson-04_v8_carousel__slide_04.jpg",
+    "lesson-04_v8_carousel__slide_05.jpg",
+    "lesson-04_v8_carousel__slide_06.jpg",
+    "lesson-04_v8_carousel__slide_07.jpg",
+    "lesson-04_v8_carousel__slide_08.jpg",
+    "lesson-04_v8_carousel__slide_09.jpg",
+    "lesson-04_v8_carousel__slide_10.jpg"
+  ],
+  "source": "ai-made-simple/production/lesson-04/renders/lesson-04_v8_carousel_instagram.json"
+}
