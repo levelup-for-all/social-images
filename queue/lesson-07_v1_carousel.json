@@ -1,0 +1,19 @@
+{
+  "id": "lesson-07_v1_carousel",
+  "at": "2027-01-05T09:15:00-06:00",
+  "kind": "carousel",
+  "caption": "Challenge your AI: the short version. Swipe through.\n\n1. Don't ask if it's sure. Ask it to show you.\n\nFull lesson on YouTube: \"How to challenge AI: 6 ways to catch made-up answers\" (link in bio).\n\n#AI #AITips #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-07_v1_carousel__slide_01.jpg",
+    "lesson-07_v1_carousel__slide_02.jpg",
+    "lesson-07_v1_carousel__slide_03.jpg",
+    "lesson-07_v1_carousel__slide_04.jpg",
+    "lesson-07_v1_carousel__slide_05.jpg",
+    "lesson-07_v1_carousel__slide_06.jpg",
+    "lesson-07_v1_carousel__slide_07.jpg",
+    "lesson-07_v1_carousel__slide_08.jpg",
+    "lesson-07_v1_carousel__slide_09.jpg"
+  ],
+  "source": "ai-made-simple/production/lesson-07/renders/lesson-07_v1_carousel_instagram.json"
+}
