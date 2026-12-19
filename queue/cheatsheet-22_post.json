@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-22_post",
+  "at": "2027-01-04T12:00:00-06:00",
+  "kind": "image",
+  "caption": "What are embeddings in AI? How AI search finds things by meaning, on one page.\n\nIn a grocery store, similar things sit together: cereal next to oats, next to granola. Ask for something for breakfast and you walk to that aisle, even though no box says \"something for breakfast\".\n\nAI search can work the same way. Every piece of text gets a spot, next to pieces with a similar meaning. That spot is its embedding.\n\nSo a search for \"how do I get my money back?\" can find the page called \"returns policy\".\n\nFor exact things, like a product code or an error number, keyword search is often better. Good systems use both.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full lesson on YouTube: \"How to give AI the right context: RAG and vector search explained\" (link in bio).\n\n#Embeddings #VectorSearch #LearnAI #AIExplained #SemanticSearch",
+  "alt": "Cheat sheet titled What is an embedding? from AI Made Simple. A colourful grocery store seen from above, with similar products grouped together in long aisles, with the line: A shelf spot, by meaning. Same aisle in the store: Cereal; Oats; Granola. Why it helps: Search \"money back\" and it finds \"returns policy\". Different words, same aisle. Where it struggles: Exact codes, names, error numbers. Use keyword search too.",
+  "media": [
+    "cheatsheet-22_post__cheatsheet-22_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-22-embeddings/renders/cheatsheet-22_post_instagram.json"
+}
