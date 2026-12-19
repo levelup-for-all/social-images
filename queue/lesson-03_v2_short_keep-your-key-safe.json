@@ -1,0 +1,11 @@
+{
+  "id": "lesson-03_v2_short_keep-your-key-safe",
+  "at": "2026-12-21T21:00:00-06:00",
+  "kind": "reel",
+  "caption": "Bots look for leaked API keys in public code\n\nThree habits before you build with AI: keep your key out of your code, define the fields you need, and check the bill.\n\nFull lesson on YouTube: \"What is an API? Your first AI API call in Python\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with ElevenLabs.\n\n#AI #API #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-03_v2_short_keep-your-key-safe__lesson-03_v2_short_keep-your-key-safe.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-03/renders/lesson-03_v2_short_keep-your-key-safe_instagram.json"
+}
