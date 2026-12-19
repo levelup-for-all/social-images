@@ -1,0 +1,11 @@
+{
+  "id": "cheatsheet-07_post",
+  "at": "2026-12-19T17:00:00-06:00",
+  "kind": "image",
+  "caption": "How to test an AI prompt like an engineer, on one page.\n\nA prompt that worked once isn't finished. It's a first draft.\n\nEngineers test code with different inputs. Do the same with prompts: try a small input, a big one and a messy one. The messy one is usually where it breaks.\n\nWhen it breaks, change one thing at a time: a rule, or a better example. Then rerun all your test inputs and compare the answers side by side.\n\nRun each one more than once, too. The same prompt can give a different answer each time. If it's only good some of the time, it isn't ready. Once it works, save it and share it with your team.\n\nThe term: these tests are called evals.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full lesson on YouTube: \"How to write better AI prompts\" (link in bio).\n\n#PromptEngineering #AIEvals #LearnAI #AIExplained #ChatGPT",
+  "alt": "Cheat sheet titled How do you test a prompt?, from AI Made Simple. A glowing inspection machine checks three parcels, a small box, a large box and a messy one, with green lights over the first two and a red light over the messy one, with the line: Like code, one good answer isn't proof. Try different inputs: a small one, a big one, a messy one. When it breaks: change one thing at a time, then rerun every input and compare. Before you trust it: run each input more than once, then save it as a tool.",
+  "media": [
+    "cheatsheet-07_post__cheatsheet-07_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-07-test-prompts/renders/cheatsheet-07_post_instagram.json"
+}
