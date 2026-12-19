@@ -1,0 +1,18 @@
+{
+  "id": "lesson-06_v1_carousel",
+  "at": "2027-01-02T09:15:00-06:00",
+  "kind": "carousel",
+  "caption": "Giving AI the right context: the short version. Swipe through.\n\n1. Two students, one open-book exam. The one with the right page wins.\n2. Same task, longer input: every model got less reliable.\n3. The middle of a long pile is where your key instruction gets lost.\n4. RAG: look it up first, then answer. Like an open-book exam.\n5. Chunks: documents cut into index cards.\n6. Vector search: a store shelved by meaning. Money back finds returns.\n7. Keyword search reads the exact label. Good systems use both.\n8. Looking it up isn't a guarantee. Check the page it used.\n\nFull lesson on YouTube: \"How to give AI the right context: RAG and vector search explained\" (link in bio).\n\n#AI #RAG #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-06_v1_carousel__slide_01.jpg",
+    "lesson-06_v1_carousel__slide_02.jpg",
+    "lesson-06_v1_carousel__slide_03.jpg",
+    "lesson-06_v1_carousel__slide_04.jpg",
+    "lesson-06_v1_carousel__slide_05.jpg",
+    "lesson-06_v1_carousel__slide_06.jpg",
+    "lesson-06_v1_carousel__slide_07.jpg",
+    "lesson-06_v1_carousel__slide_08.jpg"
+  ],
+  "source": "ai-made-simple/production/lesson-06/renders/lesson-06_v1_carousel_instagram.json"
+}
