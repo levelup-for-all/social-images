@@ -1,0 +1,26 @@
+# Posts due Instagram items from queue/ (see poster/instagram_poster.py). Source: video-series/pipeline/cloud/.
+name: Post to Instagram
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: instagram-post
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post what is due
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_ID: ${{ secrets.IG_ID }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "instagram-poster"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 poster/instagram_poster.py
