@@ -15,5 +15,11 @@
     "recap-01_v2_carousel__slide_08.jpg",
     "recap-01_v2_carousel__slide_09.jpg"
   ],
-  "source": "ai-made-simple/production/recap-01/renders/recap-01_v2_carousel_instagram.json"
+  "source": "ai-made-simple/production/recap-01/renders/recap-01_v2_carousel_instagram.json",
+  "posted": {
+    "id": "18434579173157877",
+    "media_type": "CAROUSEL_ALBUM",
+    "permalink": "https://www.instagram.com/p/DhQWpEPCVW4/",
+    "timestamp": "2026-12-22T15:16:39+0000"
+  }
 }
