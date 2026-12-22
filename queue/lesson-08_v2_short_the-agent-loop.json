@@ -1,0 +1,11 @@
+{
+  "id": "lesson-08_v2_short_the-agent-loop",
+  "at": "2027-01-17T18:00:00-06:00",
+  "kind": "reel",
+  "caption": "The agent loop: think, act, check\n\nAn agent is an LLM that uses tools, in a loop, to reach a goal. Think, act, check, and round again until it's done or needs a person.\n\nFull lesson on YouTube: \"What is an AI agent, really? The parts, the loop, examples\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with CloneVoice.\n\n#AI #AIAgents #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-08_v2_short_the-agent-loop__lesson-08_v2_short_the-agent-loop.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-08/renders/lesson-08_v2_short_the-agent-loop_instagram.json"
+}
