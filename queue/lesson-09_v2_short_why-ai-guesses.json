@@ -1,0 +1,11 @@
+{
+  "id": "lesson-09_v2_short_why-ai-guesses",
+  "at": "2027-01-19T18:00:00-06:00",
+  "kind": "reel",
+  "caption": "Why AI guesses, even with a good prompt\n\nA better prompt can't fix a missing fact. The model never saw the table, so it guessed the column name.\n\nFull lesson on YouTube: \"Prompt vs context vs harness: why the same AI gives better work\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with CloneVoice.\n\n#AI #ContextEngineering #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-09_v2_short_why-ai-guesses__lesson-09_v2_short_why-ai-guesses.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-09/renders/lesson-09_v2_short_why-ai-guesses_instagram.json"
+}
