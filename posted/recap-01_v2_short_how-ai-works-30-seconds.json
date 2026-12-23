@@ -7,5 +7,11 @@
   "media": [
     "recap-01_v2_short_how-ai-works-30-seconds__recap-01_v2_short_how-ai-works-30-seconds.mp4"
   ],
-  "source": "ai-made-simple/production/recap-01/renders/recap-01_v2_short_how-ai-works-30-seconds_instagram.json"
+  "source": "ai-made-simple/production/recap-01/renders/recap-01_v2_short_how-ai-works-30-seconds_instagram.json",
+  "posted": {
+    "id": "18137101654690192",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhRSnA3zAzw/",
+    "timestamp": "2026-12-23T00:00:49+0000"
+  }
 }
