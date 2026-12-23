@@ -1,0 +1,11 @@
+{
+  "id": "lesson-09_v2_short_what-is-context",
+  "at": "2027-01-19T21:00:00-06:00",
+  "kind": "reel",
+  "caption": "What is context in AI? A film set explains it\n\nContext is everything the model can see when it answers: your prompt, your files, the chat so far.\n\nFull lesson on YouTube: \"Prompt vs context vs harness: why the same AI gives better work\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with CloneVoice.\n\n#AI #ContextEngineering #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-09_v2_short_what-is-context__lesson-09_v2_short_what-is-context.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-09/renders/lesson-09_v2_short_what-is-context_instagram.json"
+}
