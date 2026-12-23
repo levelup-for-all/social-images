@@ -1,0 +1,11 @@
+{
+  "id": "lesson-09_v2_short_let-code-count",
+  "at": "2027-01-20T21:00:00-06:00",
+  "kind": "reel",
+  "caption": "Don't let AI do the counting\n\nDeterministic: the same input gives the same answer, every time. Let the database add up the money.\n\nFull lesson on YouTube: \"Prompt vs context vs harness: why the same AI gives better work\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with CloneVoice.\n\n#AI #ContextEngineering #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-09_v2_short_let-code-count__lesson-09_v2_short_let-code-count.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-09/renders/lesson-09_v2_short_let-code-count_instagram.json"
+}
