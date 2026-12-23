@@ -1,0 +1,11 @@
+{
+  "id": "lesson-09_v2_short_what-is-a-harness",
+  "at": "2027-01-20T09:00:00-06:00",
+  "kind": "reel",
+  "caption": "What is an AI harness?\n\nThe harness is everything around the model that gets the work done. First job: give it only the pages it needs.\n\nFull lesson on YouTube: \"Prompt vs context vs harness: why the same AI gives better work\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with CloneVoice.\n\n#AI #ContextEngineering #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-09_v2_short_what-is-a-harness__lesson-09_v2_short_what-is-a-harness.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-09/renders/lesson-09_v2_short_what-is-a-harness_instagram.json"
+}
