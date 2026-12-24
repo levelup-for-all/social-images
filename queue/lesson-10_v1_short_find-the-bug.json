@@ -1,0 +1,11 @@
+{
+  "id": "lesson-10_v1_short_find-the-bug",
+  "at": "2027-01-23T21:00:00-06:00",
+  "kind": "reel",
+  "caption": "Can you find this bug in 5 seconds?\n\nWhy does the app think 95 is bigger than 100? One hint: look at how each weight is saved.\n\nFull lesson on YouTube: \"How to learn with AI without getting weaker\" (link in bio).\n\nThe narration is an AI voice: a clone of my own voice, made with CloneVoice.\n\n#AI #LearnWithAI #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-10_v1_short_find-the-bug__lesson-10_v1_short_find-the-bug.mp4"
+  ],
+  "source": "ai-made-simple/production/lesson-10/renders/lesson-10_v1_short_find-the-bug_instagram.json"
+}
