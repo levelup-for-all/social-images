@@ -1,0 +1,20 @@
+{
+  "id": "lesson-10_v1_carousel",
+  "at": "2027-01-23T09:15:00-06:00",
+  "kind": "carousel",
+  "caption": "Learn with AI without getting weaker: the short version. Swipe through.\n\n1. A good spotter gives you the least help that keeps you moving.\n2. Climb the ladder of hints one step at a time, only when you're stuck.\n3. With hints, not answers, the drop in exam results was gone.\n\nFull lesson on YouTube: \"How to learn with AI without getting weaker\" (link in bio).\n\n#AI #LearnWithAI #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-10_v1_carousel__slide_01.jpg",
+    "lesson-10_v1_carousel__slide_02.jpg",
+    "lesson-10_v1_carousel__slide_03.jpg",
+    "lesson-10_v1_carousel__slide_04.jpg",
+    "lesson-10_v1_carousel__slide_05.jpg",
+    "lesson-10_v1_carousel__slide_06.jpg",
+    "lesson-10_v1_carousel__slide_07.jpg",
+    "lesson-10_v1_carousel__slide_08.jpg",
+    "lesson-10_v1_carousel__slide_09.jpg",
+    "lesson-10_v1_carousel__slide_10.jpg"
+  ],
+  "source": "ai-made-simple/production/lesson-10/renders/lesson-10_v1_carousel_instagram.json"
+}
