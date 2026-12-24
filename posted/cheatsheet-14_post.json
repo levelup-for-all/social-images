@@ -1,0 +1,17 @@
+{
+  "id": "cheatsheet-14_post",
+  "at": "2026-12-24T12:00:00-06:00",
+  "kind": "image",
+  "caption": "How much does AI cost? What you pay for when you use an AI API, on one page.\n\nThrough an API, you pay for tokens: the small pieces of text a model reads and writes. About 750 English words is roughly 1,000 tokens.\n\nThe bill has two lines. Tokens in: your instructions, your message and anything you paste. Tokens out: what the model writes back, which usually costs more per token.\n\nOne short message costs very little. Thousands of them add up. So look at the counts while you build, not after.\n\nChat apps are different: most have a free plan or a monthly price.\n\nCover image made with AI.\n\nSave this for later and share it with someone learning AI. Full lesson on YouTube: \"What is an API? Your first AI API call in Python\" (link in bio).\n\n#AICost #Tokens #LearnAI #AIExplained #BuildWithAI",
+  "alt": "Cheat sheet titled What does an AI answer cost? from AI Made Simple. An old brass cash register prints a long blank receipt across a dark wooden counter, beside a small pile of gold coins, with the line: Every order comes with a bill. What's on the bill (API): Tokens in: what you send; Tokens out: what it writes. Good to know: Per token, what it writes usually costs more than what you send. The habit: Check the counts while you build, before your script runs 1,000 times.",
+  "media": [
+    "cheatsheet-14_post__cheatsheet-14_post.jpg"
+  ],
+  "source": "ai-made-simple/social/cheatsheet-14-ai-cost/renders/cheatsheet-14_post_instagram.json",
+  "posted": {
+    "id": "18165028570591017",
+    "permalink": "https://www.instagram.com/p/DhVzADPlFNa/",
+    "timestamp": "2026-12-24T18:00:29+0000",
+    "media_type": "IMAGE"
+  }
+}
