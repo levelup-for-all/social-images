@@ -8,6 +8,9 @@ The PC (tools/social.py post-due, or cloud-queue) puts each approved post in tha
 This script posts what is due, in order, then moves the item to posted/<id>.json (with the permalink) and deletes its
 media. A post more than LATE_HOURS late is held, never posted in a burst: give it a new time in social_plan.yaml.
 A failed post is tried again next run; the run then ends in failure so GitHub emails the owner.
+Instagram can answer "Application request limit reached" and publish the post anyway (2026-12-24: 33 copies of one
+post), so an error never counts as "not posted": before every post, and after a publish error, the account's own recent
+posts are checked for this caption. If that check fails, nothing is posted.
 
 Needs: IG_TOKEN and IG_ID (repo secrets), GH_TOKEN (the workflow token), GITHUB_REPOSITORY. Standard library only.
 Kept in video-series/pipeline/cloud/ and copied to the image repo by `social.py cloud-deploy`.
@@ -111,7 +114,24 @@ def drop(put):
             print(f"  note: could not remove {path}: {e}")
 
 
+def already_live(item):
+    """The first post on the account with this caption since the item was due, or None. Raises Fail if it can't tell."""
+    since = dt.datetime.fromisoformat(item["at"]) - dt.timedelta(minutes=5)
+    want = " ".join(item["caption"].split())
+    live = ig("GET", f"{IG}/media", fields="id,permalink,timestamp,media_type,caption", limit="50")["data"]
+    same = [m for m in live if " ".join(m.get("caption", "").split()) == want
+            and dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z") >= since]
+    if not same:
+        return None
+    first = min(same, key=lambda m: m["timestamp"])
+    return {k: first[k] for k in ("id", "permalink", "timestamp", "media_type")}
+
+
 def post_item(item, tmp):
+    live = already_live(item)
+    if live:
+        print("  already on Instagram (an earlier run published it): not posting again", flush=True)
+        return live
     files = [download(a, tmp) for a in item["media"]]
     kind, cap = item["kind"], item["caption"]
     if kind == "reel":
@@ -135,8 +155,17 @@ def post_item(item, tmp):
             wait_ready(cid, kind)
         finally:
             drop(put)
-    m = ig("POST", f"{IG}/media_publish", creation_id=cid)
-    return ig("GET", m["id"], fields="id,permalink,timestamp,media_type")
+    try:
+        m = ig("POST", f"{IG}/media_publish", creation_id=cid)
+        return ig("GET", m["id"], fields="id,permalink,timestamp,media_type")
+    except (Fail, OSError) as e:
+        print(f"  publish answered with an error: {e}; checking whether it went out", flush=True)
+        for _ in range(4):
+            time.sleep(15)
+            live = already_live(item)
+            if live:
+                return live
+        raise Fail(f"not on Instagram after the error: {e}") from None
 
 
 def save(path, data):
@@ -174,7 +203,7 @@ def main():
         print(f"due: {it['at']} {it['kind']} {it['id']}", flush=True)
         try:
             info = post_item(it, tmp)
-        except Fail as e:
+        except (Fail, OSError) as e:
             print(f"  failed: {e}", flush=True)
             failed.append(it["id"])
             continue
