@@ -1,0 +1,19 @@
+{
+  "id": "lesson-11_v2_carousel",
+  "at": "2027-01-30T09:15:00-06:00",
+  "kind": "carousel",
+  "caption": "What is MCP? How AI connects to your apps: the short version. Swipe through.\n\n1. Every plug introduces itself: what I am, and what I can do.\n2. One shared port: 7 links instead of 12.\n3. Three questions before you trust a connected AI.\n\nFull lesson on YouTube: \"What is MCP? How AI connects to your apps, explained simply\" (link in bio).\n\n#MCP #AI #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "lesson-11_v2_carousel__slide_01.jpg",
+    "lesson-11_v2_carousel__slide_02.jpg",
+    "lesson-11_v2_carousel__slide_03.jpg",
+    "lesson-11_v2_carousel__slide_04.jpg",
+    "lesson-11_v2_carousel__slide_05.jpg",
+    "lesson-11_v2_carousel__slide_06.jpg",
+    "lesson-11_v2_carousel__slide_07.jpg",
+    "lesson-11_v2_carousel__slide_08.jpg",
+    "lesson-11_v2_carousel__slide_09.jpg"
+  ],
+  "source": "ai-made-simple/production/lesson-11/renders/lesson-11_v2_carousel_instagram.json"
+}
