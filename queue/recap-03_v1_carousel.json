@@ -1,0 +1,19 @@
+{
+  "id": "recap-03_v1_carousel",
+  "at": "2027-01-26T09:15:00-06:00",
+  "kind": "carousel",
+  "caption": "16 AI agent terms, one road: the short version. Swipe through.\n\n1. Agent: AI that uses tools, in a loop, to reach a goal.\n2. Reward hacking: passing the check, without doing the job.\n3. Harness: everything around the model that gets the work done.\n4. Scaffolding: help that shrinks as you grow.\n\nFull lesson on YouTube: \"AI agent terms explained simply: harness, memory, skills (+ quiz)\" (link in bio).\n\n#AI #AIQuiz #AIMadeSimple #LearnAI #ArtificialIntelligence",
+  "alt": "",
+  "media": [
+    "recap-03_v1_carousel__slide_01.jpg",
+    "recap-03_v1_carousel__slide_02.jpg",
+    "recap-03_v1_carousel__slide_03.jpg",
+    "recap-03_v1_carousel__slide_04.jpg",
+    "recap-03_v1_carousel__slide_05.jpg",
+    "recap-03_v1_carousel__slide_06.jpg",
+    "recap-03_v1_carousel__slide_07.jpg",
+    "recap-03_v1_carousel__slide_08.jpg",
+    "recap-03_v1_carousel__slide_09.jpg"
+  ],
+  "source": "ai-made-simple/production/recap-03/renders/recap-03_v1_carousel_instagram.json"
+}
