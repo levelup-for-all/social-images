@@ -16,5 +16,11 @@
     "lesson-04_v8_carousel__slide_09.jpg",
     "lesson-04_v8_carousel__slide_10.jpg"
   ],
-  "source": "ai-made-simple/production/lesson-04/renders/lesson-04_v8_carousel_instagram.json"
+  "source": "ai-made-simple/production/lesson-04/renders/lesson-04_v8_carousel_instagram.json",
+  "posted": {
+    "id": "18448992994176018",
+    "permalink": "https://www.instagram.com/p/Dhap0bAJRMo/",
+    "timestamp": "2026-12-26T15:16:42+0000",
+    "media_type": "CAROUSEL_ALBUM"
+  }
 }
