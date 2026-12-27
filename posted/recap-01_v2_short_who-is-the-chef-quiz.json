@@ -7,5 +7,11 @@
   "media": [
     "recap-01_v2_short_who-is-the-chef-quiz__recap-01_v2_short_who-is-the-chef-quiz.mp4"
   ],
-  "source": "ai-made-simple/production/recap-01/renders/recap-01_v2_short_who-is-the-chef-quiz_instagram.json"
+  "source": "ai-made-simple/production/recap-01/renders/recap-01_v2_short_who-is-the-chef-quiz_instagram.json",
+  "posted": {
+    "id": "18105721574551746",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DhdMylaifKY/",
+    "timestamp": "2026-12-27T15:00:53+0000"
+  }
 }
